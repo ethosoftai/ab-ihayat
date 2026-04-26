@@ -125,12 +125,6 @@ python scripts/run_pipeline.py \
 
 ---
 
-## ⚠️ Gizlilik Uyarısı
-
-WhatsApp mesajları kişisel verilerdir. `.gitignore` dosyası `.txt` ve `.jsonl` dosyalarını repoya yüklememeni sağlayacak şekilde ayarlanmıştır. Mesaj dosyalarını kesinlikle herkese açık bir repoya yükleme.
-
----
-
 ## 🙏 Teşekkürler
 
 - [WAC2J](https://github.com/jaylann/WAC2J) — WhatsApp → JSONL dönüşümü
