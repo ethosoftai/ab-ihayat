@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ortam
+.env
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb
+
+# Eğitim çıktıları
+outputs/
+*.jsonl
+*.bin
+*.safetensors
+*.ckpt
+
+# WhatsApp mesaj dosyaları (kişisel veri!)
+*.txt
+!README.md
+
+# Araçlar
+.DS_Store
+.idea/
+.vscode/
